@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LivrExpress - Livraison Rapide à Dakar</title>
+    <meta name="description" content="LivrExpress est le service de livraison le plus rapide et fiable à Dakar. Envoyez vos colis en un éclair.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Livr<span>Express</span></div>
+            <ul class="nav-links">
+                <li><a href="#comment-ca-marche">Comment ça marche</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#temoignages">Témoignages</a></li>
+                <li><a href="#" class="open-contact-modal">Nous contacter</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Vos colis livrés à Dakar, <br><span>en un éclair.</span></h1>
+                <p>Le service de livraison le plus rapide, fiable et sécurisé du Sénégal. Expédiez en toute sérénité.</p>
+                <a href="#" class="cta-button open-contact-modal">Envoyer un colis maintenant</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1617865261596-3c0f4f72fa13?auto=format&fit=crop&q=80&w=800" alt="Coursier en moto effectuant une livraison rapide">
+            </div>
+        </section>
+
+        <section id="comment-ca-marche" class="how-it-works">
+            <h2>Comment ça marche ?</h2>
+            <p class="section-subtitle">Trois étapes simples pour expédier votre colis</p>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>1. Préparez votre colis</h3>
+                    <p>Emballez votre article et renseignez les informations de livraison en ligne ou via WhatsApp.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>2. Nous récupérons</h3>
+                    <p>Un de nos livreurs vient récupérer le colis chez vous ou à votre bureau dans l'heure.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>3. C'est livré !</h3>
+                    <p>Votre destinataire reçoit le colis rapidement, avec un suivi en temps réel.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tarifs" class="pricing">
+            <h2>Nos Tarifs</h2>
+            <p class="section-subtitle">Des prix clairs et transparents pour tous vos besoins</p>
+            <div class="pricing-container">
+                <div class="pricing-card">
+                    <h3>Standard</h3>
+                    <div class="price">2000 <span>FCFA</span></div>
+                    <p class="delivery-time">Livraison en 24h</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Suivi de colis basique</li>
+                        <li><i class="fas fa-check"></i> Assurance standard</li>
+                        <li><i class="fas fa-check"></i> Zone: Dakar Plateau / Médina</li>
+                    </ul>
+                    <button class="btn-outline open-contact-modal">Choisir</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="badge">Plus Populaire</div>
+                    <h3>Express</h3>
+                    <div class="price">10000 <span>FCFA</span></div>
+                    <p class="delivery-time">Livraison en 2h</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Suivi en temps réel</li>
+                        <li><i class="fas fa-check"></i> Assurance premium</li>
+                        <li><i class="fas fa-check"></i> Zone: Grand Dakar / Almadies</li>
+                        <li><i class="fas fa-check"></i> Support prioritaire</li>
+                    </ul>
+                    <button class="btn-primary open-contact-modal">Choisir</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Banlieue</h3>
+                    <div class="price">20000 <span>FCFA</span></div>
+                    <p class="delivery-time">Livraison le jour même</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Suivi en temps réel</li>
+                        <li><i class="fas fa-check"></i> Assurance premium</li>
+                        <li><i class="fas fa-check"></i> Zone: Pikine / Guédiawaye / Rufisque</li>
+                    </ul>
+                    <button class="btn-outline open-contact-modal">Choisir</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="temoignages" class="testimonials">
+            <h2>Ce que disent nos clients</h2>
+            <p class="section-subtitle">La satisfaction de nos clients est notre priorité</p>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review">"Un service incroyable ! J'ai envoyé un document urgent aux Almadies, il est arrivé en moins d'une heure. Les livreurs sont très pro."</p>
+                    <div class="client-info">
+                        <div class="avatar"><img src="https://ui-avatars.com/api/?name=Aissatou+D&background=1a73e8&color=fff&rounded=true" alt="Avatar Aissatou"></div>
+                        <div class="client-details">
+                            <h4>Aissatou D.</h4>
+                            <p>Entrepreneuse</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review">"Je gère une boutique en ligne et LivrExpress a complètement changé la donne pour moi. Mes clients sont toujours satisfaits des délais."</p>
+                    <div class="client-info">
+                        <div class="avatar"><img src="https://ui-avatars.com/api/?name=Moussa+S&background=1a73e8&color=fff&rounded=true" alt="Avatar Moussa"></div>
+                        <div class="client-details">
+                            <h4>Moussa S.</h4>
+                            <p>E-commerçant</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                    <p class="review">"Prix transparents, application facile à utiliser. C'est de loin le meilleur service de livraison à Dakar actuellement."</p>
+                    <div class="client-info">
+                        <div class="avatar"><img src="https://ui-avatars.com/api/?name=Fatou+N&background=1a73e8&color=fff&rounded=true" alt="Avatar Fatou"></div>
+                        <div class="client-details">
+                            <h4>Fatou N.</h4>
+                            <p>Particulier</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Livr<span>Express</span></h3>
+                <p>La référence de la livraison express, sécurisée et fiable partout à Dakar et dans la banlieue.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contactez-nous</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Point E, Rue de Fatick, Dakar</p>
+                <p><i class="fas fa-phone-alt"></i> +221 77 123 45 67</p>
+                <p><i class="fas fa-envelope"></i> contact@livrexpress.sn</p>
+            </div>
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LivrExpress. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Nous Contacter</h2>
+            <p>Remplissez ce formulaire et nous vous recontacterons rapidement.</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Numéro de téléphone</label>
+                    <input type="tel" id="phone" required placeholder="Ex: 77 123 45 67">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message ou détails de la demande</label>
+                    <textarea id="message" rows="4" required placeholder="Que souhaitez-vous envoyer ?"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Envoyer la demande</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
